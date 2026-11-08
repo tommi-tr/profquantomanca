@@ -143,7 +143,7 @@ body.rtl #pp .sw{margin-right:0;margin-left:1.2em}
     <div class="corner cl"><button class="ib" id="bHelp" data-it="help" title="Istruzioni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></svg></button></div>
     <div class="corner">
       <button class="ib" id="bPal" data-it="palette" title="Colori"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 9-9c0 2.2-1.8 3.5-3.8 3.5H15a2 2 0 0 0-1.4 3.4A1.3 1.3 0 0 1 12 21z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></svg></button>
-      <a class="ib" id="bDl" href="https://github.com/tommi-tr/profquantomanca/blob/main/dist/profquantomanca_v1.9.html" target="_blank" rel="noopener" data-it="download" title="Scarica"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+      <a class="ib" id="bDl" href="https://github.com/tommi-tr/profquantomanca/blob/main/dist/profquantomanca_v1.10.html" target="_blank" rel="noopener" data-it="download" title="Scarica"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
       <button class="ib" id="bLang" data-it="lang" title="Lingua"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></button>
     </div>
     <div class="stack" id="stack">
@@ -214,7 +214,7 @@ rom:{play:'Parti',pause:'Aspetta',reset:'Ricomincia',notes:'Appunti',full:'Scher
 ven:{play:'Parti',pause:'Speta',reset:'Tàca da novo',notes:'Apunti',full:'Schermo grando',exit:'Va fora',endBtn:'Fin',start:'Inìsio',now:'Che ora xe?',rem:'Quanto che manca',dur:'Quanto che dura',end:'Fin',hint:'se te struchi "parti" el se ferma',paused:'Fermo',startsAt:'Taca ae ',timeUp:'Xe finìo el tempo',defMsg:'Consegné',cancel:'Lassa star',save:'Salva'},
 fano:{play:'Parti',pause:"'Speta",reset:'Arparti',notes:'Apunt',full:'Scherm gros',exit:'Scherm ninin',endBtn:'Fin',start:'Inisi',now:'Che or è?',rem:'Quant manca',dur:'Quant dura',end:'Fin',hint:'se calsi "parti" sta bon',paused:'Blochet',startsAt:'Inisia alle ',timeUp:'È scadut el temp',defMsg:'Consegna',cancel:'Annulla',save:'Salva',deflt:'Predefinit',write:'Scrivi makì'}
 };
-var langs=['it'],lang='it',dialOn=false,VER='1.9';
+var langs=['it'],lang='it',dialOn=false,VER='1.10';
 function isDial(c){for(var i=0;i<DIALS.length;i++)if(DIALS[i][0]==c)return true;return false}
 function trL(lg,k){var d=I[lg];return(d&&d[k]!=null)?d[k]:(I.it[k]!=null?I.it[k]:'')}
 function J(f,sep){var o=[],i,v;for(i=0;i<langs.length;i++){v=f(langs[i]);if(o.indexOf(v)<0)o.push(v)}
@@ -375,14 +375,23 @@ $('tClr').onclick=function(){ctx.clearRect(0,0,cv.width,cv.height);ta.value='';s
 ta.oninput=function(){store(KEY+'.txt',ta.value)};
 function saveInk(){clearTimeout(inkT);inkT=setTimeout(function(){try{store(KEY+'.ink',cv.toDataURL('image/png'))}catch(e){}},600)}
 function xy(cx,cy){var r=cv.getBoundingClientRect();return[(cx-r.left)*dpr,(cy-r.top)*dpr]}
-function seg(x,y){ctx.globalCompositeOperation=mode=='er'?'destination-out':'source-over';ctx.strokeStyle=col;ctx.lineCap='round';ctx.lineJoin='round';
-  ctx.lineWidth=mode=='er'?cv.height*0.05:Math.max(2,cv.height*0.006);ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(x,y);ctx.stroke();lx=x;ly=y}
-function dn(cx,cy){if(mode=='txt')return;dr=true;var p=xy(cx,cy);lx=p[0]+0.1;ly=p[1];seg(p[0],p[1])}
-function mv(cx,cy){if(!dr)return;var p=xy(cx,cy);seg(p[0],p[1])}
-function up(){if(dr){dr=false;saveInk()}}
+/* tratto morbido: tutti i punti intermedi (coalesced events) + curve di Bézier sui punti medi */
+var px=0,py=0,mx=0,my=0,pid=null;
+function pen(){ctx.globalCompositeOperation=mode=='er'?'destination-out':'source-over';ctx.strokeStyle=col;ctx.fillStyle=col;ctx.lineCap='round';ctx.lineJoin='round';
+  ctx.lineWidth=mode=='er'?cv.height*0.05:Math.max(2,cv.height*0.006)}
+function dn(cx,cy){if(mode=='txt')return;dr=true;var p=xy(cx,cy);px=mx=p[0];py=my=p[1];pen();
+  ctx.beginPath();ctx.arc(px,py,ctx.lineWidth/2,0,Math.PI*2);ctx.fill()}
+function mv(cx,cy){if(!dr)return;var p=xy(cx,cy),x=p[0],y=p[1],dx=x-px,dy=y-py;
+  if(dx*dx+dy*dy<1)return;
+  var nx=(px+x)/2,ny=(py+y)/2;pen();ctx.beginPath();ctx.moveTo(mx,my);ctx.quadraticCurveTo(px,py,nx,ny);ctx.stroke();
+  mx=nx;my=ny;px=x;py=y}
+function up(e){if(e&&pid!==null&&e.pointerId!==undefined&&e.pointerId!==pid)return;pid=null;
+  if(dr){dr=false;pen();ctx.beginPath();ctx.moveTo(mx,my);ctx.lineTo(px,py);ctx.stroke();saveInk()}}
 if(window.PointerEvent){
-  cv.addEventListener('pointerdown',function(e){e.preventDefault();try{cv.setPointerCapture(e.pointerId)}catch(_){}dn(e.clientX,e.clientY)});
-  cv.addEventListener('pointermove',function(e){mv(e.clientX,e.clientY)});
+  cv.addEventListener('pointerdown',function(e){e.preventDefault();if(pid!==null&&dr)return;pid=e.pointerId;try{cv.setPointerCapture(e.pointerId)}catch(_){}dn(e.clientX,e.clientY)});
+  cv.addEventListener('pointermove',function(e){if(e.pointerId!==pid)return;
+    var list=(e.getCoalescedEvents&&e.getCoalescedEvents())||[];if(!list.length)list=[e];
+    for(var i=0;i<list.length;i++)mv(list[i].clientX,list[i].clientY)});
   cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
 }else{
   cv.addEventListener('touchstart',function(e){e.preventDefault();var t=e.touches[0];dn(t.clientX,t.clientY)});
