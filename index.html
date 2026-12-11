@@ -176,7 +176,7 @@ body.lt #hp .ib,body.lt #pp .ib{background:rgba(255,255,255,.12);border-color:rg
     <div class="corner cl"><button class="ib" id="bHelp" data-it="help" title="Istruzioni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></svg></button></div>
     <div class="corner">
       <button class="ib" id="bPal" data-it="setT" title="Impostazioni"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
-      <a class="ib" id="bDl" href="https://github.com/tommi-tr/profquantomanca/blob/main/dist/profquantomanca_v1.11.html" target="_blank" rel="noopener" data-it="download" title="Scarica"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+      <a class="ib" id="bDl" href="https://github.com/tommi-tr/profquantomanca/blob/main/dist/profquantomanca_v1.12.html" target="_blank" rel="noopener" data-it="download" title="Scarica"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
       <button class="ib" id="bLang" data-it="lang" title="Lingua"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></button>
     </div>
     <div class="stack" id="stack">
@@ -247,7 +247,7 @@ rom:{play:'Parti',pause:'Aspetta',reset:'Ricomincia',notes:'Appunti',full:'Scher
 ven:{play:'Parti',pause:'Speta',reset:'Tàca da novo',notes:'Apunti',full:'Schermo grando',exit:'Va fora',endBtn:'Fin',start:'Inìsio',now:'Che ora xe?',rem:'Quanto che manca',dur:'Quanto che dura',end:'Fin',hint:'se te struchi "parti" el se ferma',paused:'Fermo',startsAt:'Taca ae ',timeUp:'Xe finìo el tempo',defMsg:'Consegné',cancel:'Lassa star',save:'Salva'},
 fano:{play:'Parti',pause:"'Speta",reset:'Arparti',notes:'Apunt',full:'Scherm gros',exit:'Scherm ninin',endBtn:'Fin',start:'Inisi',now:'Che or è?',rem:'Quant manca',dur:'Quant dura',end:'Fin',hint:'se calsi "parti" sta bon',paused:'Blochet',startsAt:'Inisia alle ',timeUp:'È scadut el temp',defMsg:'Consegna',cancel:'Annulla',save:'Salva',deflt:'Predefinit',write:'Scrivi makì'}
 };
-var langs=['it'],lang='it',dialOn=false,VER='1.11';
+var langs=['it'],lang='it',dialOn=false,VER='1.12';
 function isDial(c){for(var i=0;i<DIALS.length;i++)if(DIALS[i][0]==c)return true;return false}
 function trL(lg,k){var d=I[lg];return(d&&d[k]!=null)?d[k]:(I.it[k]!=null?I.it[k]:'')}
 function J(f,sep){var o=[],i,v;for(i=0;i<langs.length;i++){v=f(langs[i]);if(o.indexOf(v)<0)o.push(v)}
@@ -337,11 +337,22 @@ function balloon(x,y,sc,c1,c2,an,ph){var g='<g transform="translate('+x+','+y+')
   return an?'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -26;0 0" dur="9s" begin="-'+ph+'s" repeatCount="indefinite"/>'+g+'</g>':g}
 function scSky(L,an){var d='',o='',i;
   if(L){d=lg('sky',[[0,'#a9d8ff'],[.6,'#d9ecff'],[1,'#ffe5d1']]);o='<rect width="1600" height="900" fill="url(#sky)"/><circle cx="1330" cy="170" r="110" fill="#fff0b5" opacity=".45"/><circle cx="1330" cy="170" r="62" fill="#ffe08a"/>'+cloud(260,210,1.3,an,'#fff',.85,120)+cloud(560,110,.9,an,'#fff',.8,150)+cloud(1180,430,1.1,an,'#fff',.8,130)+cloud(200,640,1,an,'#fff',.8,140)+cloud(1180,790,1.3,an,'#fff',.85,110)+cloud(1480,700,.8,an,'#fff',.8,160)+balloon(430,470,.9,'#ff8f8f','#fff',an,0)+balloon(1020,300,.7,'#8fd8b0','#fff',an,3)+balloon(1380,560,1,'#b9a2ff','#ffe9a8',an,6)}
-  else{d='<radialGradient id="sp" cx=".5" cy=".4" r=".9"><stop offset="0" stop-color="#241660"/><stop offset=".6" stop-color="#0c0a2e"/><stop offset="1" stop-color="#03040d"/></radialGradient><radialGradient id="n1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient><radialGradient id="n2"><stop offset="0" stop-color="#2563eb" stop-opacity=".4"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient><radialGradient id="n3"><stop offset="0" stop-color="#db2777" stop-opacity=".35"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>'+lg('pl',[[0,'#ffcf8a'],[1,'#c4503f']],1,1)+lg('pb',[[0,'#8fd3ff'],[1,'#3a5fcf']],1,1);
-    o='<rect width="1600" height="900" fill="url(#sp)"/><circle cx="400" cy="250" r="420" fill="url(#n1)"/><circle cx="1250" cy="650" r="460" fill="url(#n2)"/><circle cx="900" cy="150" r="300" fill="url(#n3)" opacity=".7"/>'+stars(4,150,900,an,'#fff');
-    o+='<g transform="translate(250,700)"><g transform="rotate(-18)"><ellipse rx="230" ry="46" fill="none" stroke="#ffd9a0" stroke-width="12" opacity=".75"/></g><circle r="120" fill="url(#pl)"/><path d="M-108,-30 Q0,-8 108,-48" stroke="#fff" opacity=".2" stroke-width="10" fill="none"/><path d="M-96,36 Q0,60 100,10" stroke="#7a2a22" opacity=".25" stroke-width="12" fill="none"/><g transform="rotate(-18)"><path d="M-230,0 A230,46 0 0 0 230,0" fill="none" stroke="#ffd9a0" stroke-width="12" opacity=".95"/></g></g>';
-    o+='<circle cx="1400" cy="190" r="48" fill="url(#pb)"/><circle cx="1386" cy="176" r="12" fill="#fff" opacity=".18"/><circle cx="1170" cy="740" r="28" fill="#c9cbe0"/><circle cx="1162" cy="732" r="7" fill="#9a9cbc" opacity=".7"/><circle cx="1182" cy="750" r="5" fill="#9a9cbc" opacity=".7"/>';
-    if(an)o+='<g opacity="0"><path d="M1500,60 L1600,20" stroke="#fff" stroke-width="3" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="0 0;-500 260;-500 260" keyTimes="0;.1;1" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;.03;.1;1" dur="14s" repeatCount="indefinite"/></g>'}
+  else{d=lg('sk',[[0,'#010208'],[.7,'#0a0f1c'],[1,'#1a2234']]);var r=RG(77),n,x,y,z,t,u,gx,gy,k,w,hz;
+    o='<rect width="1600" height="900" fill="url(#sk)"/>';
+    /* stelle deboli, ovunque sopra le montagne */
+    for(i=0;i<1000;i++){x=r()*1600;y=Math.pow(r(),1.1)*780;z=.45+r()*.75;t=.2+r()*.55;o+='<circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(z)+'" fill="#fff" opacity="'+F(t)+'"/>'}
+    /* fascia della Via Lattea: solo densità di stelle minuscole, nessun colore */
+    for(i=0;i<1700;i++){k=r();gx=1750-k*1900;gy=-120+k*820;u=(r()+r()+r()-1.5)*170;x=gx+u*.55;y=gy+u*.83;if(y<0||y>780)continue;z=.35+r()*.6;t=.25+r()*.6;o+='<circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(z)+'" fill="#f4f6ff" opacity="'+F(t)+'"/>'}
+    /* stelle medie con scintillio */
+    for(i=0;i<110;i++){x=r()*1600;y=r()*700;z=.9+r()*1;t=.45+r()*.5;u=r();o+='<circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(z)+'" fill="'+(u<.3?'#fff2e0':u<.55?'#e6efff':'#fff')+'" opacity="'+F(t)+'">'+(an&&i%3==0?'<animate attributeName="opacity" values="'+F(t)+';'+F(t*.35)+';'+F(t)+'" dur="'+F(2.5+u*5)+'s" begin="-'+F(u*7)+'s" repeatCount="indefinite"/>':'')+'</circle>'}
+    /* stelle luminose con alone e raggi */
+    for(i=0;i<13;i++){x=80+r()*1440;y=40+r()*560;z=1.8+r()*1.5;u=r();
+      o+='<circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(z*5)+'" fill="#fff" opacity=".07"/><circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(z*2.2)+'" fill="#fff" opacity=".18"/><circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(z)+'" fill="#fff">'+(an?'<animate attributeName="opacity" values="1;.55;1" dur="'+F(3+u*4)+'s" begin="-'+F(u*6)+'s" repeatCount="indefinite"/>':'')+'</circle>';
+      if(i%3==0)o+='<path d="M'+F(x-z*7)+','+F(y)+'H'+F(x+z*7)+'M'+F(x)+','+F(y-z*7)+'V'+F(y+z*7)+'" stroke="#fff" stroke-width=".9" opacity=".35"/>'}
+    /* montagne: ai lati alte, al centro basse, così il cielo si apre in mezzo */
+    function mt(seed,base,hc,he,step,c){var q=RG(seed),p=[],xx=-60,up=true,m,h;while(xx<1700){m=Math.abs(xx-800)/800;h=hc+(he-hc)*Math.pow(m,1.5);p.push([xx,up?base-h*(.65+q()*.5):base-h*q()*.25]);xx+=step*(.55+q()*.9);up=!up}return ptsPath(p,c)}
+    o+=mt(11,800,90,520,150,'#0a0e18')+mt(12,850,50,430,120,'#050811')+mt(13,910,25,300,95,'#010206');
+    if(an)o+='<g opacity="0"><path d="M1180,70 L1290,30" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="0 0;-420 190;-420 190" keyTimes="0;.08;1" dur="16s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;.02;.08;1" dur="16s" repeatCount="indefinite"/></g>'}
   return wrapSvg(d,o,L)}
 function sceneSvg(id,L,an){return id=='sc_forest'?scForest(L,an):id=='sc_aqua'?scAqua(L,an):id=='sc_mount'?scMount(L,an):scSky(L,an)}
 
