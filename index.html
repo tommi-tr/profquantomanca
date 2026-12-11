@@ -75,19 +75,6 @@ body.hasar .lab,body.hasar #lp .lph,body.hasar #hp h2{letter-spacing:0}
 body.rtl .sb,body.rtl .pill,body.rtl .tm,body.rtl #kT,body.rtl #kE,body.rtl #mp,body.rtl #toast,body.rtl #pp,body.rtl #lp .lph,body.rtl #lp .lpf,body.rtl .hint{direction:rtl}
 body.rtl .sb svg{margin-right:0;margin-left:.8em}
 body.rtl .pill .lab{margin-right:0;margin-left:1.1em}
-body.rtl #pp .sw{margin-right:0;margin-left:1.2em}
-#pp{position:fixed;z-index:10;display:none;padding:.8em;box-sizing:border-box;background:rgba(16,18,28,.97);border:.1em solid rgba(255,255,255,.3);border-radius:1.2em}
-#pp button{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;width:100%;padding:.6em 1em;border-radius:.6em;color:#fff;white-space:nowrap;box-sizing:border-box}
-#pp button.on{background:rgba(255,255,255,.25)}
-#pp button span{font-size:1.8em}
-#pp .sw{display:-webkit-box;display:-webkit-flex;display:flex;margin-right:1.2em}
-#pp .sw i{display:block;width:1.8em;height:1.8em;border-radius:50%;margin-right:-.5em;border:.12em solid rgba(16,18,28,.97)}
-#pp .sep{height:.1em;background:rgba(255,255,255,.15);margin:.6em .4em}
-#pp .tg{-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between}
-#pp .sl{width:4.4em;height:2.4em;border-radius:2em;background:rgba(255,255,255,.2);position:relative;margin-left:2em;-webkit-flex-shrink:0;flex-shrink:0}
-#pp .sl i{position:absolute;top:.3em;left:.3em;width:1.8em;height:1.8em;border-radius:50%;background:#fff;-webkit-transition:left .2s;transition:left .2s}
-#pp .sl.on{background:rgba(160,200,255,.7)}
-#pp .sl.on i{left:2.3em}
 .corner.cl{right:auto;left:3em}
 .corner.cl .ib{margin-left:0}
 #hov{position:fixed;top:0;left:0;right:0;bottom:0;z-index:12;display:none;background:rgba(0,0,0,.55)}
@@ -124,6 +111,52 @@ body.rtl #pp .sw{margin-right:0;margin-left:1.2em}
 .k.q span{font-size:1.6em}
 .k.ok{background:rgba(255,255,255,.36);border-color:#fff}
 .k.wide span{font-size:1.7em}
+
+/* pannello impostazioni */
+#pp{position:fixed;z-index:10;display:none;top:2em;right:2em;width:56em;max-width:96%;max-height:94%;overflow:auto;-webkit-overflow-scrolling:touch;box-sizing:border-box;padding:2.4em 2.6em 2.2em;background:rgba(14,16,25,.97);border:.1em solid rgba(255,255,255,.3);border-radius:1.8em;color:#fff}
+#pp h1{font-size:2.8em;font-weight:400;margin:0 0 .5em;line-height:1.1}
+#pp h2{font-size:1.5em;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);margin:1.5em 0 .6em}
+#pp .x{position:absolute;top:1.4em;right:1.4em;margin:0}
+#pp .nt{font-size:1.5em;line-height:1.35;color:rgba(255,255,255,.7);margin:.8em 0 0}
+.sr{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;min-height:4.6em;border-bottom:.06em solid rgba(255,255,255,.12);cursor:pointer}
+.scb{width:2.8em;height:2.8em;border-radius:.6em;border:.14em solid rgba(255,255,255,.75);box-sizing:border-box;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:center;-webkit-justify-content:center;justify-content:center;margin-right:1.3em;-webkit-flex-shrink:0;flex-shrink:0;color:#10131c}
+.scb.on{background:#fff;border-color:#fff}
+.scb svg{width:1.9em;height:1.9em;stroke-width:3;visibility:hidden}
+.scb.on svg{visibility:visible}
+.slb{-webkit-box-flex:1;-webkit-flex:1;flex:1;font-size:1.9em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sr.off .slb,.sr.off .zs{opacity:.4}
+.zs{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;margin-left:1em;cursor:default}
+.zb{width:3.4em;height:3.4em;border-radius:.9em;background:rgba(255,255,255,.12);border:.1em solid rgba(255,255,255,.4);color:#fff;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:center;-webkit-justify-content:center;justify-content:center;box-sizing:border-box}
+.zb svg{width:1.7em;height:1.7em}
+.zb:active{background:rgba(255,255,255,.4)}
+.zb.dis{opacity:.3}
+.zv{width:6.2em;text-align:center;font-size:1.6em;color:rgba(255,255,255,.9);font-variant-numeric:tabular-nums}
+.seg{display:-webkit-box;display:-webkit-flex;display:flex}
+.seg button{-webkit-box-flex:1;-webkit-flex:1;flex:1;height:3.6em;border:.1em solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);color:#fff;box-sizing:border-box}
+.seg button span{font-size:1.8em}
+.seg button:first-child{border-radius:1em 0 0 1em}
+.seg button:last-child{border-radius:0 1em 1em 0;border-left:0}
+.seg button.on{background:#fff;color:#10131c;border-color:#fff}
+.bgg{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:0 -.4em}
+.bgt{position:relative;width:15.6em;height:8.4em;margin:.4em;border-radius:1em;border:.2em solid transparent;background-size:cover;background-position:center;overflow:hidden;box-sizing:border-box;color:#fff}
+.bgt span{position:absolute;left:0;right:0;bottom:0;padding:.35em .7em;font-size:1.4em;background:rgba(0,0,0,.5);text-align:left;white-space:nowrap}
+.bgt.on{border-color:#fff;box-shadow:0 0 0 .22em rgba(255,255,255,.4)}
+#bg svg{display:block;width:100%;height:100%;stroke:none;stroke-width:1}
+body.sc .num,body.sc .lab{text-shadow:0 .04em .3em rgba(0,0,0,.4)}
+/* modalità chiara: niente bianco abbagliante, testo blu notte */
+body.lt{color:#1c2340}
+body.lt .lab{color:rgba(28,35,64,.82)}
+body.lt .hint{color:rgba(28,35,64,.72)}
+body.lt .pill{background:rgba(255,255,255,.5);border-color:rgba(28,35,64,.22)}
+body.lt .bar{background:rgba(28,35,64,.16)}
+body.lt .sb,body.lt .ib{background:rgba(255,255,255,.6);border-color:rgba(28,35,64,.38);color:#1c2340}
+body.lt .sb.act,body.lt .ib.act{background:rgba(28,35,64,.16);border-color:#1c2340}
+body.lt .sb:active,body.lt .ib:active{background:rgba(28,35,64,.22)}
+body.lt.sc .num,body.lt.sc .lab{text-shadow:0 0 .3em rgba(255,255,255,.55)}
+body.lt .notes{background:rgba(18,22,40,.9);color:#fff}
+body.lt #kp,body.lt #lp,body.lt #pp,body.lt #mp,body.lt #hp,body.lt #toast{color:#fff}
+body.lt #kp .lab{color:rgba(255,255,255,.82)}
+body.lt #hp .ib,body.lt #pp .ib{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
 </style>
 </head>
 <body>
@@ -142,20 +175,20 @@ body.rtl #pp .sw{margin-right:0;margin-left:1.2em}
     </div>
     <div class="corner cl"><button class="ib" id="bHelp" data-it="help" title="Istruzioni"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></svg></button></div>
     <div class="corner">
-      <button class="ib" id="bPal" data-it="palette" title="Colori"><svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 1 9-9c0 2.2-1.8 3.5-3.8 3.5H15a2 2 0 0 0-1.4 3.4A1.3 1.3 0 0 1 12 21z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></svg></button>
-      <a class="ib" id="bDl" href="https://github.com/tommi-tr/profquantomanca/blob/main/dist/profquantomanca_v1.10.html" target="_blank" rel="noopener" data-it="download" title="Scarica"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+      <button class="ib" id="bPal" data-it="setT" title="Impostazioni"><svg viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg></button>
+      <a class="ib" id="bDl" href="https://github.com/tommi-tr/profquantomanca/blob/main/dist/profquantomanca_v1.11.html" target="_blank" rel="noopener" data-it="download" title="Scarica"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
       <button class="ib" id="bLang" data-it="lang" title="Lingua"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></button>
     </div>
     <div class="stack" id="stack">
-      <div class="tm"><span class="lab" data-i="start">Inizio</span><span class="num big tap" id="vStart" dir="ltr" style="color:#a8cfff">--:--</span><span class="hint" id="hStart" data-i="hint">si blocca premendo play</span></div>
-      <div class="pill"><span class="lab" data-i="now">Ora attuale</span><span class="num" id="vNow" dir="ltr">--:--</span></div>
-      <div class="tm">
+      <div class="tm" id="tStart"><span class="lab" data-i="start">Inizio</span><span class="num big tap" id="vStart" dir="ltr" style="color:#a8cfff">--:--</span><span class="hint" id="hStart" data-i="hint">si blocca premendo play</span></div>
+      <div class="pill" id="pNow"><span class="lab" data-i="now">Ora attuale</span><span class="num" id="vNow" dir="ltr">--:--</span></div>
+      <div class="tm" id="tRem">
         <span class="lab" id="lRem">Tempo rimanente</span>
         <span class="num rem tap" id="vRem">--:--</span>
-        <div class="bar"><div id="bar"></div></div>
+        <div class="bar" id="barW"><div id="bar"></div></div>
       </div>
-      <div class="pill"><span class="lab" data-i="dur">Durata</span><span class="num tap" id="vDur">--</span></div>
-      <div class="tm"><span class="lab" data-i="end">Fine</span><span class="num big tap" id="vEnd" dir="ltr" style="color:#d6c6ff">--:--</span></div>
+      <div class="pill" id="pDur"><span class="lab" data-i="dur">Durata</span><span class="num tap" id="vDur">--</span></div>
+      <div class="tm" id="tEnd"><span class="lab" data-i="end">Fine</span><span class="num big tap" id="vEnd" dir="ltr" style="color:#d6c6ff">--:--</span></div>
     </div>
   </div>
   <div class="notes" id="notes"><div class="nin">
@@ -202,19 +235,19 @@ var LANGS=[['it','Italiano'],['en','English'],['fr','Français'],['es','Español
 var DIALS=[['fano','Fanese'],['emil','Emiliano'],['nap','Napoletano'],['rom','Romanesco'],['ven','Veneto']];
 var RTL={ar:1};
 var I={
-it:{lang2:'Puoi sceglierne fino a due',help:'Istruzioni',palette:'Colori',pAurora:'Aurora',pOcean:'Oceano',pSunset:'Tramonto',pForest:'Bosco',pBw:'Bianco e nero',grad:'Sfondo sfumato',play:'Play',pause:'Pausa',reset:'Reset',notes:'Note',full:'Schermo intero',exit:'Esci',endBtn:'Fine',start:'Inizio',now:'Ora attuale',rem:'Tempo rimanente',dur:'Durata',end:'Fine',hint:'si blocca premendo play',paused:'In pausa',startsAt:'Inizia alle ',timeUp:'Tempo scaduto',defMsg:'Consegnare',kStart:'Inizio',kEnd:'Fine',kDur:'Durata (minuti)',kRem:'Rimanente (minuti)',cancel:'Annulla',save:'Salva',deflt:'Predefinito',msgTitle:'Messaggio da visualizzare alla fine:',msgHelp:'Compare al posto del tempo quando il timer arriva a zero. Puoi andare a capo. Massimo 120 caratteri.',write:'Scrivi qui',errFmt:'Es. 1100 = 11:00',errBad:'Orario non valido',errMin:'Almeno 1 minuto',errAfter:"Dev'essere dopo l'inizio",errBefore:"Dev'essere prima della fine",fsMsg:'Schermo intero non disponibile qui: usa il menu del browser o il tasto F11',pen:'Penna',kbd:'Tastiera',eraser:'Gomma',white:'Bianco',yellow:'Giallo',blue:'Azzurro',clear:'Cancella tutto',closeNotes:'Chiudi note',download:'Scarica il file',lang:'Lingua'},
-en:{lang2:'You can pick up to two',help:'Instructions',palette:'Colours',pAurora:'Aurora',pOcean:'Ocean',pSunset:'Sunset',pForest:'Forest',pBw:'Black and white',grad:'Gradient background',play:'Play',pause:'Pause',reset:'Reset',notes:'Notes',full:'Full screen',exit:'Exit',endBtn:'End',start:'Start',now:'Current time',rem:'Time remaining',dur:'Duration',end:'End',hint:'locks when you press play',paused:'Paused',startsAt:'Starts at ',timeUp:"Time's up",defMsg:'Hand in your work',kStart:'Start',kEnd:'End',kDur:'Duration (minutes)',kRem:'Remaining (minutes)',cancel:'Cancel',save:'Save',deflt:'Default',msgTitle:'Message to show at the end:',msgHelp:'Shown instead of the time when the timer reaches zero. You can add line breaks. Up to 120 characters.',write:'Write here',errFmt:'E.g. 1100 = 11:00',errBad:'Invalid time',errMin:'At least 1 minute',errAfter:'Must be after the start',errBefore:'Must be before the end',fsMsg:"Full screen isn't available here: use the browser menu or F11",pen:'Pen',kbd:'Keyboard',eraser:'Eraser',white:'White',yellow:'Yellow',blue:'Light blue',clear:'Clear all',closeNotes:'Close notes',download:'Download the file',lang:'Language'},
-fr:{lang2:'Vous pouvez en choisir deux',help:'Mode d’emploi',palette:'Couleurs',pAurora:'Aurore',pOcean:'Océan',pSunset:'Coucher de soleil',pForest:'Forêt',pBw:'Noir et blanc',grad:'Fond dégradé',play:'Démarrer',pause:'Pause',reset:'Réinitialiser',notes:'Notes',full:'Plein écran',exit:'Quitter',endBtn:'Fin',start:'Début',now:'Heure actuelle',rem:'Temps restant',dur:'Durée',end:'Fin',hint:'se fige quand on appuie sur démarrer',paused:'En pause',startsAt:'Commence à ',timeUp:'Temps écoulé',defMsg:'Rendez vos copies',kStart:'Début',kEnd:'Fin',kDur:'Durée (minutes)',kRem:'Restant (minutes)',cancel:'Annuler',save:'Enregistrer',deflt:'Par défaut',msgTitle:'Message à afficher à la fin :',msgHelp:"S'affiche à la place du temps quand le minuteur arrive à zéro. Vous pouvez aller à la ligne. 120 caractères maximum.",write:'Écrivez ici',errFmt:'Ex. 1100 = 11:00',errBad:'Heure non valide',errMin:'Au moins 1 minute',errAfter:'Doit être après le début',errBefore:'Doit être avant la fin',fsMsg:"Plein écran indisponible ici : utilisez le menu du navigateur ou F11",pen:'Stylo',kbd:'Clavier',eraser:'Gomme',white:'Blanc',yellow:'Jaune',blue:'Bleu clair',clear:'Tout effacer',closeNotes:'Fermer les notes',download:'Télécharger le fichier',lang:'Langue'},
-es:{lang2:'Puedes elegir hasta dos',help:'Instrucciones',palette:'Colores',pAurora:'Aurora',pOcean:'Océano',pSunset:'Atardecer',pForest:'Bosque',pBw:'Blanco y negro',grad:'Fondo degradado',play:'Iniciar',pause:'Pausa',reset:'Reiniciar',notes:'Notas',full:'Pantalla completa',exit:'Salir',endBtn:'Fin',start:'Inicio',now:'Hora actual',rem:'Tiempo restante',dur:'Duración',end:'Fin',hint:'se fija al pulsar iniciar',paused:'En pausa',startsAt:'Empieza a las ',timeUp:'Tiempo agotado',defMsg:'Entregad el trabajo',kStart:'Inicio',kEnd:'Fin',kDur:'Duración (minutos)',kRem:'Restante (minutos)',cancel:'Cancelar',save:'Guardar',deflt:'Predeterminado',msgTitle:'Mensaje que se mostrará al final:',msgHelp:'Aparece en lugar del tiempo cuando el temporizador llega a cero. Puedes saltar de línea. Máximo 120 caracteres.',write:'Escribe aquí',errFmt:'Ej. 1100 = 11:00',errBad:'Hora no válida',errMin:'Al menos 1 minuto',errAfter:'Debe ser después del inicio',errBefore:'Debe ser antes del fin',fsMsg:'Pantalla completa no disponible aquí: usa el menú del navegador o F11',pen:'Lápiz',kbd:'Teclado',eraser:'Goma',white:'Blanco',yellow:'Amarillo',blue:'Celeste',clear:'Borrar todo',closeNotes:'Cerrar notas',download:'Descargar el archivo',lang:'Idioma'},
-de:{lang2:'Bis zu zwei auswählbar',help:'Anleitung',palette:'Farben',pAurora:'Polarlicht',pOcean:'Ozean',pSunset:'Sonnenuntergang',pForest:'Wald',pBw:'Schwarz-Weiß',grad:'Farbverlauf im Hintergrund',play:'Start',pause:'Pause',reset:'Zurücksetzen',notes:'Notizen',full:'Vollbild',exit:'Beenden',endBtn:'Ende',start:'Beginn',now:'Aktuelle Uhrzeit',rem:'Verbleibende Zeit',dur:'Dauer',end:'Ende',hint:'wird mit Start festgelegt',paused:'Pausiert',startsAt:'Beginnt um ',timeUp:'Zeit abgelaufen',defMsg:'Bitte abgeben',kStart:'Beginn',kEnd:'Ende',kDur:'Dauer (Minuten)',kRem:'Verbleibend (Minuten)',cancel:'Abbrechen',save:'Speichern',deflt:'Standard',msgTitle:'Nachricht, die am Ende angezeigt wird:',msgHelp:'Erscheint statt der Zeit, wenn der Timer null erreicht. Zeilenumbrüche sind möglich. Höchstens 120 Zeichen.',write:'Hier schreiben',errFmt:'Z. B. 1100 = 11:00',errBad:'Ungültige Uhrzeit',errMin:'Mindestens 1 Minute',errAfter:'Muss nach dem Beginn liegen',errBefore:'Muss vor dem Ende liegen',fsMsg:'Vollbild hier nicht verfügbar: Browsermenü oder F11 verwenden',pen:'Stift',kbd:'Tastatur',eraser:'Radierer',white:'Weiß',yellow:'Gelb',blue:'Hellblau',clear:'Alles löschen',closeNotes:'Notizen schließen',download:'Datei herunterladen',lang:'Sprache'},
-ar:{lang2:'يمكنك اختيار لغتين كحد أقصى',help:'التعليمات',palette:'الألوان',pAurora:'شفق',pOcean:'محيط',pSunset:'غروب',pForest:'غابة',pBw:'أبيض وأسود',grad:'خلفية متدرجة',play:'تشغيل',pause:'إيقاف مؤقت',reset:'إعادة ضبط',notes:'ملاحظات',full:'ملء الشاشة',exit:'خروج',endBtn:'النهاية',start:'البداية',now:'الوقت الحالي',rem:'الوقت المتبقي',dur:'المدة',end:'النهاية',hint:'يُثبَّت عند الضغط على تشغيل',paused:'متوقف مؤقتًا',startsAt:'يبدأ الساعة ',timeUp:'انتهى الوقت',defMsg:'سلّموا أوراقكم',kStart:'البداية',kEnd:'النهاية',kDur:'المدة (بالدقائق)',kRem:'المتبقي (بالدقائق)',cancel:'إلغاء',save:'حفظ',deflt:'الافتراضي',msgTitle:'الرسالة التي تظهر عند النهاية:',msgHelp:'تظهر بدلًا من الوقت عندما يصل المؤقت إلى الصفر. يمكنك الانتقال إلى سطر جديد. الحد الأقصى 120 حرفًا.',write:'اكتب هنا',errFmt:'مثال: \u20661100 = 11:00\u2069',errBad:'وقت غير صالح',errMin:'دقيقة واحدة على الأقل',errAfter:'يجب أن يكون بعد البداية',errBefore:'يجب أن يكون قبل النهاية',fsMsg:'ملء الشاشة غير متاح هنا: استخدم قائمة المتصفح أو مفتاح F11',pen:'قلم',kbd:'لوحة المفاتيح',eraser:'ممحاة',white:'أبيض',yellow:'أصفر',blue:'أزرق فاتح',clear:'مسح الكل',closeNotes:'إغلاق الملاحظات',download:'تنزيل الملف',lang:'اللغة',minU:'دقيقة',hU:'س'},
+it:{setT:'Impostazioni',setShow:'Cosa mostrare',setBg:'Sfondo',toneD:'Scuro',toneL:'Chiaro',bar:'Barra di avanzamento',warnOn:'Avviso giallo verso la fine',anim:'Sfondo animato',szMin:'Più piccolo',szPlus:'Più grande',pPeach:'Pesca',pMint:'Menta',pAzure:'Azzurro',pLav:'Lavanda',pSand:'Sabbia',sForest:'Foresta',sAqua:'Acquario',sMount:'Montagne',sSky:'Cielo',gradsT:'Sfumature',scenesT:'Paesaggi',showHelp:'Se nascondi il tempo rimanente, a tempo scaduto il messaggio di fine compare comunque.',close:'Chiudi',lang2:'Puoi sceglierne fino a due',help:'Istruzioni',palette:'Colori',pAurora:'Aurora',pOcean:'Oceano',pSunset:'Tramonto',pForest:'Bosco',pBw:'Bianco e nero',grad:'Sfondo sfumato',play:'Play',pause:'Pausa',reset:'Reset',notes:'Note',full:'Schermo intero',exit:'Esci',endBtn:'Fine',start:'Inizio',now:'Ora attuale',rem:'Tempo rimanente',dur:'Durata',end:'Fine',hint:'si blocca premendo play',paused:'In pausa',startsAt:'Inizia alle ',timeUp:'Tempo scaduto',defMsg:'Consegnare',kStart:'Inizio',kEnd:'Fine',kDur:'Durata (minuti)',kRem:'Rimanente (minuti)',cancel:'Annulla',save:'Salva',deflt:'Predefinito',msgTitle:'Messaggio da visualizzare alla fine:',msgHelp:'Compare al posto del tempo quando il timer arriva a zero. Puoi andare a capo. Massimo 120 caratteri.',write:'Scrivi qui',errFmt:'Es. 1100 = 11:00',errBad:'Orario non valido',errMin:'Almeno 1 minuto',errAfter:"Dev'essere dopo l'inizio",errBefore:"Dev'essere prima della fine",fsMsg:'Schermo intero non disponibile qui: usa il menu del browser o il tasto F11',pen:'Penna',kbd:'Tastiera',eraser:'Gomma',white:'Bianco',yellow:'Giallo',blue:'Azzurro',clear:'Cancella tutto',closeNotes:'Chiudi note',download:'Scarica il file',lang:'Lingua'},
+en:{setT:'Settings',setShow:'What to show',setBg:'Background',toneD:'Dark',toneL:'Light',bar:'Progress bar',warnOn:'Yellow warning near the end',anim:'Animated background',szMin:'Smaller',szPlus:'Larger',pPeach:'Peach',pMint:'Mint',pAzure:'Azure',pLav:'Lavender',pSand:'Sand',sForest:'Forest',sAqua:'Aquarium',sMount:'Mountains',sSky:'Sky',gradsT:'Gradients',scenesT:'Scenes',showHelp:'If you hide the remaining time, the end message still appears when time is up.',close:'Close',lang2:'You can pick up to two',help:'Instructions',palette:'Colours',pAurora:'Aurora',pOcean:'Ocean',pSunset:'Sunset',pForest:'Forest',pBw:'Black and white',grad:'Gradient background',play:'Play',pause:'Pause',reset:'Reset',notes:'Notes',full:'Full screen',exit:'Exit',endBtn:'End',start:'Start',now:'Current time',rem:'Time remaining',dur:'Duration',end:'End',hint:'locks when you press play',paused:'Paused',startsAt:'Starts at ',timeUp:"Time's up",defMsg:'Hand in your work',kStart:'Start',kEnd:'End',kDur:'Duration (minutes)',kRem:'Remaining (minutes)',cancel:'Cancel',save:'Save',deflt:'Default',msgTitle:'Message to show at the end:',msgHelp:'Shown instead of the time when the timer reaches zero. You can add line breaks. Up to 120 characters.',write:'Write here',errFmt:'E.g. 1100 = 11:00',errBad:'Invalid time',errMin:'At least 1 minute',errAfter:'Must be after the start',errBefore:'Must be before the end',fsMsg:"Full screen isn't available here: use the browser menu or F11",pen:'Pen',kbd:'Keyboard',eraser:'Eraser',white:'White',yellow:'Yellow',blue:'Light blue',clear:'Clear all',closeNotes:'Close notes',download:'Download the file',lang:'Language'},
+fr:{setT:'Réglages',setShow:'Que montrer',setBg:'Fond',toneD:'Sombre',toneL:'Clair',bar:'Barre de progression',warnOn:'Alerte jaune vers la fin',anim:'Fond animé',szMin:'Plus petit',szPlus:'Plus grand',pPeach:'Pêche',pMint:'Menthe',pAzure:'Azur',pLav:'Lavande',pSand:'Sable',sForest:'Forêt',sAqua:'Aquarium',sMount:'Montagnes',sSky:'Ciel',gradsT:'Dégradés',scenesT:'Paysages',showHelp:'Si vous masquez le temps restant, le message de fin s’affiche quand même.',close:'Fermer',lang2:'Vous pouvez en choisir deux',help:'Mode d’emploi',palette:'Couleurs',pAurora:'Aurore',pOcean:'Océan',pSunset:'Coucher de soleil',pForest:'Forêt',pBw:'Noir et blanc',grad:'Fond dégradé',play:'Démarrer',pause:'Pause',reset:'Réinitialiser',notes:'Notes',full:'Plein écran',exit:'Quitter',endBtn:'Fin',start:'Début',now:'Heure actuelle',rem:'Temps restant',dur:'Durée',end:'Fin',hint:'se fige quand on appuie sur démarrer',paused:'En pause',startsAt:'Commence à ',timeUp:'Temps écoulé',defMsg:'Rendez vos copies',kStart:'Début',kEnd:'Fin',kDur:'Durée (minutes)',kRem:'Restant (minutes)',cancel:'Annuler',save:'Enregistrer',deflt:'Par défaut',msgTitle:'Message à afficher à la fin :',msgHelp:"S'affiche à la place du temps quand le minuteur arrive à zéro. Vous pouvez aller à la ligne. 120 caractères maximum.",write:'Écrivez ici',errFmt:'Ex. 1100 = 11:00',errBad:'Heure non valide',errMin:'Au moins 1 minute',errAfter:'Doit être après le début',errBefore:'Doit être avant la fin',fsMsg:"Plein écran indisponible ici : utilisez le menu du navigateur ou F11",pen:'Stylo',kbd:'Clavier',eraser:'Gomme',white:'Blanc',yellow:'Jaune',blue:'Bleu clair',clear:'Tout effacer',closeNotes:'Fermer les notes',download:'Télécharger le fichier',lang:'Langue'},
+es:{setT:'Ajustes',setShow:'Qué mostrar',setBg:'Fondo',toneD:'Oscuro',toneL:'Claro',bar:'Barra de progreso',warnOn:'Aviso amarillo al final',anim:'Fondo animado',szMin:'Más pequeño',szPlus:'Más grande',pPeach:'Melocotón',pMint:'Menta',pAzure:'Azul',pLav:'Lavanda',pSand:'Arena',sForest:'Bosque',sAqua:'Acuario',sMount:'Montañas',sSky:'Cielo',gradsT:'Degradados',scenesT:'Paisajes',showHelp:'Si ocultas el tiempo restante, el mensaje final aparece igualmente.',close:'Cerrar',lang2:'Puedes elegir hasta dos',help:'Instrucciones',palette:'Colores',pAurora:'Aurora',pOcean:'Océano',pSunset:'Atardecer',pForest:'Bosque',pBw:'Blanco y negro',grad:'Fondo degradado',play:'Iniciar',pause:'Pausa',reset:'Reiniciar',notes:'Notas',full:'Pantalla completa',exit:'Salir',endBtn:'Fin',start:'Inicio',now:'Hora actual',rem:'Tiempo restante',dur:'Duración',end:'Fin',hint:'se fija al pulsar iniciar',paused:'En pausa',startsAt:'Empieza a las ',timeUp:'Tiempo agotado',defMsg:'Entregad el trabajo',kStart:'Inicio',kEnd:'Fin',kDur:'Duración (minutos)',kRem:'Restante (minutos)',cancel:'Cancelar',save:'Guardar',deflt:'Predeterminado',msgTitle:'Mensaje que se mostrará al final:',msgHelp:'Aparece en lugar del tiempo cuando el temporizador llega a cero. Puedes saltar de línea. Máximo 120 caracteres.',write:'Escribe aquí',errFmt:'Ej. 1100 = 11:00',errBad:'Hora no válida',errMin:'Al menos 1 minuto',errAfter:'Debe ser después del inicio',errBefore:'Debe ser antes del fin',fsMsg:'Pantalla completa no disponible aquí: usa el menú del navegador o F11',pen:'Lápiz',kbd:'Teclado',eraser:'Goma',white:'Blanco',yellow:'Amarillo',blue:'Celeste',clear:'Borrar todo',closeNotes:'Cerrar notas',download:'Descargar el archivo',lang:'Idioma'},
+de:{setT:'Einstellungen',setShow:'Was angezeigt wird',setBg:'Hintergrund',toneD:'Dunkel',toneL:'Hell',bar:'Fortschrittsbalken',warnOn:'Gelbe Warnung am Ende',anim:'Animierter Hintergrund',szMin:'Kleiner',szPlus:'Größer',pPeach:'Pfirsich',pMint:'Minze',pAzure:'Azur',pLav:'Lavendel',pSand:'Sand',sForest:'Wald',sAqua:'Aquarium',sMount:'Berge',sSky:'Himmel',gradsT:'Farbverläufe',scenesT:'Landschaften',showHelp:'Wenn du die verbleibende Zeit ausblendest, erscheint die Schlussmeldung trotzdem.',close:'Schließen',lang2:'Bis zu zwei auswählbar',help:'Anleitung',palette:'Farben',pAurora:'Polarlicht',pOcean:'Ozean',pSunset:'Sonnenuntergang',pForest:'Wald',pBw:'Schwarz-Weiß',grad:'Farbverlauf im Hintergrund',play:'Start',pause:'Pause',reset:'Zurücksetzen',notes:'Notizen',full:'Vollbild',exit:'Beenden',endBtn:'Ende',start:'Beginn',now:'Aktuelle Uhrzeit',rem:'Verbleibende Zeit',dur:'Dauer',end:'Ende',hint:'wird mit Start festgelegt',paused:'Pausiert',startsAt:'Beginnt um ',timeUp:'Zeit abgelaufen',defMsg:'Bitte abgeben',kStart:'Beginn',kEnd:'Ende',kDur:'Dauer (Minuten)',kRem:'Verbleibend (Minuten)',cancel:'Abbrechen',save:'Speichern',deflt:'Standard',msgTitle:'Nachricht, die am Ende angezeigt wird:',msgHelp:'Erscheint statt der Zeit, wenn der Timer null erreicht. Zeilenumbrüche sind möglich. Höchstens 120 Zeichen.',write:'Hier schreiben',errFmt:'Z. B. 1100 = 11:00',errBad:'Ungültige Uhrzeit',errMin:'Mindestens 1 Minute',errAfter:'Muss nach dem Beginn liegen',errBefore:'Muss vor dem Ende liegen',fsMsg:'Vollbild hier nicht verfügbar: Browsermenü oder F11 verwenden',pen:'Stift',kbd:'Tastatur',eraser:'Radierer',white:'Weiß',yellow:'Gelb',blue:'Hellblau',clear:'Alles löschen',closeNotes:'Notizen schließen',download:'Datei herunterladen',lang:'Sprache'},
+ar:{setT:'الإعدادات',setShow:'ما يتم عرضه',setBg:'الخلفية',toneD:'داكن',toneL:'فاتح',bar:'شريط التقدم',warnOn:'تنبيه أصفر قرب النهاية',anim:'خلفية متحركة',szMin:'أصغر',szPlus:'أكبر',pPeach:'خوخي',pMint:'نعناعي',pAzure:'أزرق سماوي',pLav:'أرجواني فاتح',pSand:'رملي',sForest:'غابة',sAqua:'حوض أسماك',sMount:'جبال',sSky:'سماء',gradsT:'تدرجات',scenesT:'مناظر',showHelp:'إذا أخفيت الوقت المتبقي، تظهر رسالة النهاية مع ذلك عند انتهاء الوقت.',close:'إغلاق',lang2:'يمكنك اختيار لغتين كحد أقصى',help:'التعليمات',palette:'الألوان',pAurora:'شفق',pOcean:'محيط',pSunset:'غروب',pForest:'غابة',pBw:'أبيض وأسود',grad:'خلفية متدرجة',play:'تشغيل',pause:'إيقاف مؤقت',reset:'إعادة ضبط',notes:'ملاحظات',full:'ملء الشاشة',exit:'خروج',endBtn:'النهاية',start:'البداية',now:'الوقت الحالي',rem:'الوقت المتبقي',dur:'المدة',end:'النهاية',hint:'يُثبَّت عند الضغط على تشغيل',paused:'متوقف مؤقتًا',startsAt:'يبدأ الساعة ',timeUp:'انتهى الوقت',defMsg:'سلّموا أوراقكم',kStart:'البداية',kEnd:'النهاية',kDur:'المدة (بالدقائق)',kRem:'المتبقي (بالدقائق)',cancel:'إلغاء',save:'حفظ',deflt:'الافتراضي',msgTitle:'الرسالة التي تظهر عند النهاية:',msgHelp:'تظهر بدلًا من الوقت عندما يصل المؤقت إلى الصفر. يمكنك الانتقال إلى سطر جديد. الحد الأقصى 120 حرفًا.',write:'اكتب هنا',errFmt:'مثال: \u20661100 = 11:00\u2069',errBad:'وقت غير صالح',errMin:'دقيقة واحدة على الأقل',errAfter:'يجب أن يكون بعد البداية',errBefore:'يجب أن يكون قبل النهاية',fsMsg:'ملء الشاشة غير متاح هنا: استخدم قائمة المتصفح أو مفتاح F11',pen:'قلم',kbd:'لوحة المفاتيح',eraser:'ممحاة',white:'أبيض',yellow:'أصفر',blue:'أزرق فاتح',clear:'مسح الكل',closeNotes:'إغلاق الملاحظات',download:'تنزيل الملف',lang:'اللغة',minU:'دقيقة',hU:'س'},
 emil:{play:'Pèrt',pause:'Aspèta',reset:'Tâca da cô',notes:'Apónt',full:'Scèrum grand',exit:'Vén fòra',endBtn:'Fén',start:'Prinzéppi',now:"Che ôra èla?",rem:'Quant al manca',dur:'Quant al dûra',end:'Fén',hint:'s’t schéc "pèrt" al s’ farma',paused:'Farmè',startsAt:'Al taca al ',timeUp:'L’é finî al tèimp',defMsg:'Cunsgnè',cancel:'Lasa stèr',save:'Salva'},
 nap:{play:'Parte',pause:'Aspè',reset:'Accummencia n’ata vota',notes:'Appunte',full:'Schermo gruosso',exit:'Jesce',endBtn:'Fine',start:'Accummenciamiento',now:'Che ora è?',rem:'Quanto ce manca',dur:'Quanto dura',end:'Fine',hint:'si sprimme "parte" se ferma',paused:'Fermo',startsAt:'Accummencia ’e ',timeUp:'È fernuto ’o tiempo',defMsg:'Cunsignate',cancel:'Lassa stà',save:'Sarva'},
 rom:{play:'Parti',pause:'Aspetta',reset:'Ricomincia',notes:'Appunti',full:'Schermo grosso',exit:'Esci',endBtn:'Fine',start:'Se comincia',now:'Che ore so’?',rem:'Quanto manca',dur:'Quanto dura',end:'Fine',hint:'si premi "parti" se ferma',paused:'Fermo',startsAt:'Se comincia alle ',timeUp:'È finito er tempo',defMsg:'Consegnate',cancel:'Lassa perde',save:'Sarva'},
 ven:{play:'Parti',pause:'Speta',reset:'Tàca da novo',notes:'Apunti',full:'Schermo grando',exit:'Va fora',endBtn:'Fin',start:'Inìsio',now:'Che ora xe?',rem:'Quanto che manca',dur:'Quanto che dura',end:'Fin',hint:'se te struchi "parti" el se ferma',paused:'Fermo',startsAt:'Taca ae ',timeUp:'Xe finìo el tempo',defMsg:'Consegné',cancel:'Lassa star',save:'Salva'},
 fano:{play:'Parti',pause:"'Speta",reset:'Arparti',notes:'Apunt',full:'Scherm gros',exit:'Scherm ninin',endBtn:'Fin',start:'Inisi',now:'Che or è?',rem:'Quant manca',dur:'Quant dura',end:'Fin',hint:'se calsi "parti" sta bon',paused:'Blochet',startsAt:'Inisia alle ',timeUp:'È scadut el temp',defMsg:'Consegna',cancel:'Annulla',save:'Salva',deflt:'Predefinit',write:'Scrivi makì'}
 };
-var langs=['it'],lang='it',dialOn=false,VER='1.10';
+var langs=['it'],lang='it',dialOn=false,VER='1.11';
 function isDial(c){for(var i=0;i<DIALS.length;i++)if(DIALS[i][0]==c)return true;return false}
 function trL(lg,k){var d=I[lg];return(d&&d[k]!=null)?d[k]:(I.it[k]!=null?I.it[k]:'')}
 function J(f,sep){var o=[],i,v;for(i=0;i<langs.length;i++){v=f(langs[i]);if(o.indexOf(v)<0)o.push(v)}
@@ -232,7 +265,7 @@ var saved=null;try{saved=JSON.parse(load(KEY)||'null')}catch(e){}
 var msg=(saved&&typeof saved.msg=='string')?saved.msg:'';
 if(saved){var sl=saved.langs||(saved.lang?[saved.lang]:null);if(sl&&sl.length){langs=[];for(var q=0;q<sl.length&&langs.length<2;q++)if(I[sl[q]])langs.push(sl[q]);if(!langs.length)langs=['it']}dialOn=!!saved.dialOn}
 lang=langs[0];
-var pal=(saved&&typeof saved.pal=='number')?saved.pal:0,grad=!(saved&&saved.grad===false);
+var grad=!(saved&&saved.grad===false);
 if(saved&&saved.S){for(var k in S)if(saved.S.hasOwnProperty(k))S[k]=saved.S[k];
   if(S.st&&now()-S.end>12*H)reset(true)}
 
@@ -253,38 +286,125 @@ function fd(ms){var m=Math.round(ms/M),h=Math.floor(m/60),u=trL(lang,'minU')||'m
 function txt(id,v){var e=$(id);if(e.textContent!==v)e.textContent=v}
 
 var bg=$('bg');
+/* ---- paesaggi illustrati: SVG generato al volo, leggero e senza immagini ---- */
+function RG(q){return function(){q=(q*9301+49297)%233280;return q/233280}}
+function F(n){return Math.round(n*10)/10}
+function lg(id,st,x2,y2){var o='<linearGradient id="'+id+'" x1="0" y1="0" x2="'+(x2||0)+'" y2="'+(y2===undefined?1:y2)+'">',i;for(i=0;i<st.length;i++)o+='<stop offset="'+st[i][0]+'" stop-color="'+st[i][1]+'"/>';return o+'</linearGradient>'}
+function wrapSvg(d,o,L){var c=L?'#fff':'#000';return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"><defs>'+d+'<radialGradient id="scr" cx=".5" cy=".5" r=".62"><stop offset="0" stop-color="'+c+'" stop-opacity="'+(L?.3:.42)+'"/><stop offset="1" stop-color="'+c+'" stop-opacity="0"/></radialGradient></defs>'+o+'<rect width="1600" height="900" fill="url(#scr)"/></svg>'}
+function stars(seed,n,ymax,an,col){var r=RG(seed),o='',i,x,y,z,t,u;for(i=0;i<n;i++){x=r()*1600;y=r()*ymax;z=.8+r()*1.8;t=r();u=r();
+  o+='<circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(z)+'" fill="'+col+'" opacity="'+F(.35+t*.6)+'">'+(an&&i%5==0?'<animate attributeName="opacity" values=".9;.2;.9" dur="'+F(2.5+u*4)+'s" begin="-'+F(u*5)+'s" repeatCount="indefinite"/>':'')+'</circle>'}return o}
+function cloud(x,y,sc,an,c,op,dur){var g='<g transform="translate('+x+','+y+') scale('+sc+')" fill="'+c+'" opacity="'+op+'"><ellipse cx="0" cy="0" rx="92" ry="34"/><circle cx="-42" cy="-22" r="38"/><circle cx="10" cy="-40" r="50"/><circle cx="60" cy="-14" r="34"/></g>';
+  if(!an)return g;return '<g><animateTransform attributeName="transform" type="translate" values="0 0;'+Math.round(70+sc*30)+' 0;0 0" dur="'+(dur||90)+'s" repeatCount="indefinite"/>'+g+'</g>'}
+function pine(x,b,h,w,c){return '<path fill="'+c+'" d="M'+F(x)+','+F(b-h)+'L'+F(x+w*.5)+','+F(b-h*.6)+'L'+F(x+w*.28)+','+F(b-h*.6)+'L'+F(x+w*.7)+','+F(b-h*.28)+'L'+F(x+w*.4)+','+F(b-h*.28)+'L'+F(x+w)+','+F(b)+'L'+F(x-w)+','+F(b)+'L'+F(x-w*.4)+','+F(b-h*.28)+'L'+F(x-w*.7)+','+F(b-h*.28)+'L'+F(x-w*.28)+','+F(b-h*.6)+'L'+F(x-w*.5)+','+F(b-h*.6)+'Z"/>'}
+function pines(seed,y,h1,h2,gap,c){var r=RG(seed),x=-40,o='<rect x="0" y="'+y+'" width="1600" height="'+(900-y)+'" fill="'+c+'"/>',h;while(x<1680){h=h1+r()*(h2-h1);o+=pine(x,y+4,h,h*.3,c);x+=gap*(.7+r()*.6)}return o}
+function scForest(L,an){var d=lg('sky',L?[[0,'#8fd3ff'],[.55,'#cdeeff'],[1,'#fff1cc']]:[[0,'#080e2b'],[.55,'#1f3866'],[1,'#4f7aa3']]),o='<rect width="1600" height="900" fill="url(#sky)"/>',r=RG(31),i,x,y,t,u;
+  if(L){o+='<circle cx="1260" cy="190" r="150" fill="#ffe9a8" opacity=".35"/><circle cx="1260" cy="190" r="100" fill="#ffe08a" opacity=".6"/><circle cx="1260" cy="190" r="64" fill="#ffd25a"/>'+cloud(300,170,1.1,an,'#fff',.8,100)+cloud(520,90,.75,an,'#fff',.7,130)+cloud(1480,330,.9,an,'#fff',.7,110);
+    for(i=0;i<4;i++)o+='<path d="M'+(430+i*70)+','+(300-i*18)+'q9,-11 18,0 q9,-11 18,0" stroke="#3b6f66" stroke-width="3" fill="none" stroke-linecap="round"/>'}
+  else o+=stars(3,70,420,an,'#fff')+'<circle cx="1260" cy="180" r="170" fill="#f6f1d0" opacity=".07"/><circle cx="1260" cy="180" r="110" fill="#f6f1d0" opacity=".12"/><circle cx="1260" cy="180" r="66" fill="#f4eecb"/><circle cx="1240" cy="165" r="12" fill="#e2d9a8" opacity=".6"/><circle cx="1282" cy="198" r="8" fill="#e2d9a8" opacity=".6"/>';
+  o+='<path d="M0,590 C300,520 600,620 900,560 S1400,520 1600,575 L1600,900 L0,900Z" fill="'+(L?'#a6dcc3':'#1d3b55')+'"/>'+pines(21,625,80,130,44,L?'#8fd1b0':'#193852');
+  o+='<path d="M0,690 C350,640 700,720 1000,670 S1450,650 1600,690 L1600,900 L0,900Z" fill="'+(L?'#7bc79f':'#12303c')+'"/>'+pines(33,720,130,210,66,L?'#5fb78b':'#0f2c36');
+  o+=pines(47,815,230,350,110,L?'#3e9a73':'#0a2024')+'<path d="M0,860 C400,830 900,880 1600,845 L1600,900 L0,900Z" fill="'+(L?'#2c7f5e':'#06161a')+'"/>';
+  if(!L)for(i=0;i<16;i++){x=r()*1600;y=480+r()*380;t=r();u=r();o+='<circle cx="'+F(x)+'" cy="'+F(y)+'" r="'+F(2.5+t*2.5)+'" fill="#f0f78a" opacity=".85">'+(an?'<animate attributeName="opacity" values="0;1;0" dur="'+F(3+u*4)+'s" begin="-'+F(u*6)+'s" repeatCount="indefinite"/><animate attributeName="cy" values="'+F(y)+';'+F(y-34)+';'+F(y)+'" dur="'+F(6+t*5)+'s" repeatCount="indefinite"/>':'')+'</circle>'}
+  return wrapSvg(d,o,L)}
+function weed(x,b,h,c,an,ph){var a='M'+x+','+b+' C'+(x-34)+','+F(b-h*.3)+' '+(x+34)+','+F(b-h*.65)+' '+x+','+F(b-h),a2='M'+x+','+b+' C'+(x+34)+','+F(b-h*.3)+' '+(x-34)+','+F(b-h*.65)+' '+x+','+F(b-h);
+  return '<path d="'+a+'" stroke="'+c+'" stroke-width="16" stroke-linecap="round" fill="none">'+(an?'<animate attributeName="d" values="'+a+';'+a2+';'+a+'" dur="'+F(5+ph*3)+'s" begin="-'+F(ph*5)+'s" repeatCount="indefinite"/>':'')+'</path>'}
+function fish(x,y,sc,c,c2,dir,an,dur,del){var f='<ellipse rx="38" ry="22" fill="'+c+'"/><path d="M-30,0L-64,-24L-64,24Z" fill="'+c2+'"/><path d="M-8,-20Q8,-42 24,-18Z" fill="'+c2+'"/><path d="M6,-17Q16,0 6,17" stroke="'+c2+'" stroke-width="4" fill="none"/><circle cx="23" cy="-4" r="5" fill="#fff"/><circle cx="24.5" cy="-4" r="2.6" fill="#10202e"/>',g='<g transform="scale('+(dir*sc)+','+sc+')">'+f+'</g>';
+  if(!an)return '<g transform="translate('+x+','+y+')">'+g+'</g>';
+  return '<g transform="translate(0,'+y+')"><g><animateTransform attributeName="transform" type="translate" from="'+(dir>0?-150:1750)+' 0" to="'+(dir>0?1750:-150)+' 0" dur="'+dur+'s" begin="-'+del+'s" repeatCount="indefinite"/>'+g+'</g></g>'}
+function jelly(x,y,sc,c,an){var g='<g transform="translate('+x+','+y+') scale('+sc+')"><path d="M-40,0 A40,34 0 0 1 40,0 Q20,10 0,6 Q-20,10 -40,0Z" fill="'+c+'" opacity=".85"/><path d="M-26,6 q-6,26 4,50 M-9,8 q6,30 -2,60 M10,8 q-6,28 3,56 M27,6 q6,26 -4,46" stroke="'+c+'" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".7"/></g>';
+  return an?'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -40;0 0" dur="7s" repeatCount="indefinite"/>'+g+'</g>':g}
+function scAqua(L,an){var d=lg('wt',L?[[0,'#c9f5f4'],[.5,'#86d6e8'],[1,'#3b9fcb']]:[[0,'#0b629a'],[.5,'#074672'],[1,'#021a38']]),o='<rect width="1600" height="900" fill="url(#wt)"/>',r=RG(5),i,x,h,cs=L?['#ff8a3d','#ffc933','#ff6b8b','#4aa8ff','#9b6bff']:['#ff9a3c','#ffd23f','#ff6f91','#6fc4ff','#b388ff'],cd=L?['#e0561b','#e0a000','#d4406a','#2b7fd8','#7340d8']:['#e06a12','#d8a800','#d4406a','#3a96e0','#8a5ae0'];
+  for(i=0;i<6;i++){x=100+i*270+r()*60;h=r();o+='<path d="M'+F(x)+',0L'+F(x+110)+',0L'+F(x+330)+',900L'+F(x+60)+',900Z" fill="#fff" opacity="'+(L?.16:.07)+'">'+(an?'<animate attributeName="opacity" values="'+(L?'.08;.2;.08':'.03;.1;.03')+'" dur="'+F(7+h*5)+'s" begin="-'+F(h*6)+'s" repeatCount="indefinite"/>':'')+'</path>'}
+  o+='<path d="M0,790 C250,750 520,800 800,775 S1350,740 1600,785 L1600,900 L0,900Z" fill="'+(L?'#efdcab':'#5c4e33')+'"/><ellipse cx="260" cy="800" rx="90" ry="46" fill="'+(L?'#a9b8c4':'#3b4a5a')+'"/><ellipse cx="330" cy="820" rx="60" ry="32" fill="'+(L?'#bcc9d3':'#4a5b6c')+'"/><ellipse cx="1330" cy="795" rx="110" ry="52" fill="'+(L?'#a9b8c4':'#3b4a5a')+'"/>';
+  for(i=0;i<9;i++){x=60+i*190+r()*80;h=160+r()*170;o+=weed(x,805,h,i%2?(L?'#4fb286':'#237a57'):(L?'#6cc79a':'#2e9b6a'),an,r())}
+  o+='<path d="M0,850 C300,820 700,870 1000,845 S1450,830 1600,850 L1600,900 L0,900Z" fill="'+(L?'#e5cb8c':'#463a26')+'"/>';
+  o+=fish(300,230,1.2,cs[0],cd[0],1,an,80,10)+fish(900,330,.9,cs[1],cd[1],-1,an,95,40)+fish(1250,560,1.4,cs[2],cd[2],1,an,110,70)+fish(500,640,.8,cs[3],cd[3],-1,an,70,20)+fish(1400,150,.7,cs[4],cd[4],1,an,90,55)+fish(700,720,1,cs[0],cd[0],-1,an,100,5);
+  o+=jelly(1150,330,1.2,L?'#ff9ec4':'#ff7ab8',an)+jelly(220,470,.8,L?'#c9a8ff':'#b48cff',an);
+  for(i=0;i<18;i++){x=r()*1600;h=r();o+='<circle cx="'+F(x)+'" cy="'+F(100+r()*750)+'" r="'+F(3+h*6)+'" fill="none" stroke="#fff" stroke-width="2" opacity=".5">'+(an?'<animate attributeName="cy" from="920" to="-30" dur="'+F(12+h*12)+'s" begin="-'+F(h*14)+'s" repeatCount="indefinite"/>':'')+'</circle>'}
+  return wrapSvg(d,o,L)}
+function ridge(seed,base,h1,h2,step,vmin){var r=RG(seed),x=-60,p=[],up=true;while(x<1700){p.push([x,up?base-(h1+r()*(h2-h1)):base-r()*vmin]);x+=step*(.6+r()*.8);up=!up}return p}
+function ptsPath(p,c){var d='M'+p[0][0]+',900L'+p[0][0]+','+F(p[0][1]),i;for(i=1;i<p.length;i++)d+='L'+F(p[i][0])+','+F(p[i][1]);return '<path d="'+d+'L'+p[p.length-1][0]+',900Z" fill="'+c+'"/>'}
+function caps(p,maxY,c){var o='',i,k,a,b,lx,ly,rx,ry,t=.3;for(i=1;i<p.length-1;i++){k=p[i];a=p[i-1];b=p[i+1];if(!(k[1]<a[1]&&k[1]<b[1])||k[1]>maxY)continue;
+  lx=k[0]+(a[0]-k[0])*t;ly=k[1]+(a[1]-k[1])*t;rx=k[0]+(b[0]-k[0])*t;ry=k[1]+(b[1]-k[1])*t;
+  o+='<path d="M'+F(k[0])+','+F(k[1])+'L'+F(lx)+','+F(ly)+'L'+F(lx+(rx-lx)*.28)+','+F(ly+22)+'L'+F(k[0])+','+F(Math.max(ly,ry)+8)+'L'+F(lx+(rx-lx)*.72)+','+F(ry+22)+'L'+F(rx)+','+F(ry)+'Z" fill="'+c+'"/>'}return o}
+function scMount(L,an){var d=lg('sky',L?[[0,'#a9d6ff'],[.5,'#dcecff'],[.8,'#ffeacf']]:[[0,'#0f1440'],[.45,'#47337f'],[.8,'#e58a7a']]),o='<rect width="1600" height="900" fill="url(#sky)"/>',m1=ridge(1,640,120,230,220,60),m2=ridge(2,720,190,330,260,70),m3=ridge(3,810,170,300,230,60);
+  if(L)o+='<circle cx="1240" cy="210" r="140" fill="#fff0b5" opacity=".4"/><circle cx="1240" cy="210" r="78" fill="#ffe08a"/>'+cloud(380,200,1.1,an,'#fff',.8,110)+cloud(1000,120,.8,an,'#fff',.7,140)+cloud(1450,380,.9,an,'#fff',.7,100);
+  else o+=stars(8,90,380,an,'#fff')+'<circle cx="1280" cy="200" r="120" fill="#fff4dc" opacity=".08"/><circle cx="1280" cy="200" r="64" fill="#fbeedd"/>';
+  o+=ptsPath(m1,L?'#bdd0f0':'#5a468f')+ptsPath(m2,L?'#9bb6e6':'#3f3478')+caps(m2,560,L?'#fff':'#ecd7ef')+ptsPath(m3,L?'#7b97d6':'#2a2260')+caps(m3,650,L?'#fff':'#e6cfe9');
+  o+=pine(90,900,230,70,L?'#4f6fb5':'#120f2b')+pine(210,905,170,52,L?'#4f6fb5':'#120f2b')+pine(1470,905,200,60,L?'#4f6fb5':'#120f2b')+pine(1550,900,250,76,L?'#4f6fb5':'#120f2b');
+  return wrapSvg(d,o,L)}
+function balloon(x,y,sc,c1,c2,an,ph){var g='<g transform="translate('+x+','+y+') scale('+sc+')"><ellipse rx="60" ry="72" fill="'+c1+'"/><path d="M-22,-68 Q-34,0 -12,66 M22,-68 Q34,0 12,66" stroke="'+c2+'" stroke-width="14" fill="none" opacity=".75"/><path d="M-26,70 L-14,104 M26,70 L14,104" stroke="#8a6a4f" stroke-width="3"/><rect x="-20" y="104" width="40" height="26" rx="5" fill="#b98b62"/></g>';
+  return an?'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -26;0 0" dur="9s" begin="-'+ph+'s" repeatCount="indefinite"/>'+g+'</g>':g}
+function scSky(L,an){var d='',o='',i;
+  if(L){d=lg('sky',[[0,'#a9d8ff'],[.6,'#d9ecff'],[1,'#ffe5d1']]);o='<rect width="1600" height="900" fill="url(#sky)"/><circle cx="1330" cy="170" r="110" fill="#fff0b5" opacity=".45"/><circle cx="1330" cy="170" r="62" fill="#ffe08a"/>'+cloud(260,210,1.3,an,'#fff',.85,120)+cloud(560,110,.9,an,'#fff',.8,150)+cloud(1180,430,1.1,an,'#fff',.8,130)+cloud(200,640,1,an,'#fff',.8,140)+cloud(1180,790,1.3,an,'#fff',.85,110)+cloud(1480,700,.8,an,'#fff',.8,160)+balloon(430,470,.9,'#ff8f8f','#fff',an,0)+balloon(1020,300,.7,'#8fd8b0','#fff',an,3)+balloon(1380,560,1,'#b9a2ff','#ffe9a8',an,6)}
+  else{d='<radialGradient id="sp" cx=".5" cy=".4" r=".9"><stop offset="0" stop-color="#241660"/><stop offset=".6" stop-color="#0c0a2e"/><stop offset="1" stop-color="#03040d"/></radialGradient><radialGradient id="n1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".45"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient><radialGradient id="n2"><stop offset="0" stop-color="#2563eb" stop-opacity=".4"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient><radialGradient id="n3"><stop offset="0" stop-color="#db2777" stop-opacity=".35"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>'+lg('pl',[[0,'#ffcf8a'],[1,'#c4503f']],1,1)+lg('pb',[[0,'#8fd3ff'],[1,'#3a5fcf']],1,1);
+    o='<rect width="1600" height="900" fill="url(#sp)"/><circle cx="400" cy="250" r="420" fill="url(#n1)"/><circle cx="1250" cy="650" r="460" fill="url(#n2)"/><circle cx="900" cy="150" r="300" fill="url(#n3)" opacity=".7"/>'+stars(4,150,900,an,'#fff');
+    o+='<g transform="translate(250,700)"><g transform="rotate(-18)"><ellipse rx="230" ry="46" fill="none" stroke="#ffd9a0" stroke-width="12" opacity=".75"/></g><circle r="120" fill="url(#pl)"/><path d="M-108,-30 Q0,-8 108,-48" stroke="#fff" opacity=".2" stroke-width="10" fill="none"/><path d="M-96,36 Q0,60 100,10" stroke="#7a2a22" opacity=".25" stroke-width="12" fill="none"/><g transform="rotate(-18)"><path d="M-230,0 A230,46 0 0 0 230,0" fill="none" stroke="#ffd9a0" stroke-width="12" opacity=".95"/></g></g>';
+    o+='<circle cx="1400" cy="190" r="48" fill="url(#pb)"/><circle cx="1386" cy="176" r="12" fill="#fff" opacity=".18"/><circle cx="1170" cy="740" r="28" fill="#c9cbe0"/><circle cx="1162" cy="732" r="7" fill="#9a9cbc" opacity=".7"/><circle cx="1182" cy="750" r="5" fill="#9a9cbc" opacity=".7"/>';
+    if(an)o+='<g opacity="0"><path d="M1500,60 L1600,20" stroke="#fff" stroke-width="3" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="0 0;-500 260;-500 260" keyTimes="0;.1;1" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;.03;.1;1" dur="14s" repeatCount="indefinite"/></g>'}
+  return wrapSvg(d,o,L)}
+function sceneSvg(id,L,an){return id=='sc_forest'?scForest(L,an):id=='sc_aqua'?scAqua(L,an):id=='sc_mount'?scMount(L,an):scSky(L,an)}
+
 var PALS=[
  {id:'aurora',h:255,a:60,o2:60,o3:-70,s:65,l:30,st:'#a8cfff',en:'#d6c6ff',w:'#ffc061',sw:['#4a2a8a','#7a2f7f','#1f4f8f']},
  {id:'ocean',h:195,a:18,o2:30,o3:-28,s:60,l:28,st:'#8fe6e0',en:'#a9c8ff',w:'#ffcf70',sw:['#135a6e','#1d3f86','#0f6b5a']},
  {id:'sunset',h:12,a:14,o2:-28,o3:26,s:68,l:30,st:'#ffc7a3',en:'#ffb0c8',w:'#ffe27a',sw:['#8a3320','#8a2350','#8a5a1a']},
  {id:'forest',h:135,a:14,o2:38,o3:-32,s:45,l:24,st:'#b9efb0',en:'#e3f3a6',w:'#ffc061',sw:['#245a2c','#1e5a55','#4f5a1c']},
  {id:'bw',h:0,a:0,o2:0,o3:0,s:0,l:24,st:'#ffffff',en:'#ffffff',w:'#ffffff',sw:['#e8e8e8','#7a7a7a','#202020']}];
-function curP(){return PALS[pal]||PALS[0]}
-function applyPal(){var P=curP();$('vStart').style.color=P.st;$('vEnd').style.color=P.en;bgu();render()}
-function bgu(){var k=now()/M,P=Math.PI*2,C=curP();
-  if(!grad){bg.style.background='#04050a';return}
+var LPALS=[
+ {id:'peach',h:18,a:14,o2:36,o3:-18,s:82,l:80,st:'#1d4fa6',en:'#6b35b0',w:'#b14a00',sw:['#ffc9a6','#ffb3c1','#ffe0a3']},
+ {id:'mint',h:150,a:16,o2:40,o3:-30,s:70,l:78,st:'#1d4fa6',en:'#6b35b0',w:'#b14a00',sw:['#a8ecc9','#9ee3e0','#d7f0a0']},
+ {id:'azure',h:205,a:14,o2:34,o3:-26,s:80,l:80,st:'#1d4fa6',en:'#6b35b0',w:'#b14a00',sw:['#a5d8ff','#b8c6ff','#9fe8e4']},
+ {id:'lav',h:265,a:16,o2:46,o3:-30,s:75,l:81,st:'#1d4fa6',en:'#6b35b0',w:'#b14a00',sw:['#cdbcff','#ffbfe0','#b5d0ff']},
+ {id:'sand',h:46,a:10,o2:-24,o3:26,s:78,l:80,st:'#1d4fa6',en:'#6b35b0',w:'#b14a00',sw:['#ffe6a0','#ffc9bd','#cde9a8']}];
+var SCN=[['sc_forest','sForest'],['sc_aqua','sAqua'],['sc_mount','sMount'],['sc_sky','sSky']];
+var SCC={d:{st:'#a8cfff',en:'#d6c6ff',w:'#ffc061'},l:{st:'#1d4fa6',en:'#6b35b0',w:'#b14a00'}};
+function palOf(id){var i;for(i=0;i<PALS.length;i++)if(PALS[i].id==id)return PALS[i];for(i=0;i<LPALS.length;i++)if(LPALS[i].id==id)return LPALS[i];return null}
+function isScene(id){return String(id).indexOf('sc_')==0}
+var bgs='aurora',tone='d',warnOn=true,V={start:1,now:1,rem:1,bar:1,dur:1,end:1},Z={start:3,now:3,rem:3,dur:3,end:3},ZS=[.5,.65,.8,1,1.2,1.4];
+(function(){var q,k;if(!saved)return;
+  if(typeof saved.bgs=='string'&&(palOf(saved.bgs)||isScene(saved.bgs)))bgs=saved.bgs;
+  else if(typeof saved.pal=='number'&&PALS[saved.pal])bgs=PALS[saved.pal].id;
+  if(saved.tone=='l')tone='l';
+  if(saved.warn===false)warnOn=false;
+  if(saved.V)for(k in V)if(saved.V[k]===0||saved.V[k]===false)V[k]=0;
+  if(saved.Z)for(k in Z){q=saved.Z[k];if(typeof q=='number'&&q>=0&&q<ZS.length)Z[k]=Math.round(q)}})();
+function fixTone(){if(isScene(bgs))return;var C=palOf(bgs);tone=(LPALS.indexOf(C)>=0)?'l':'d'}
+function curP(){if(isScene(bgs))return SCC[tone];return palOf(bgs)||PALS[0]}
+function setCls(n,on){var a=document.body.className.split(' '),o=[],i;for(i=0;i<a.length;i++)if(a[i]&&a[i]!=n)o.push(a[i]);if(on)o.push(n);document.body.className=o.join(' ')}
+function applyBg(){fixTone();var C=curP();setCls('lt',tone=='l');setCls('sc',isScene(bgs));
+  $('vStart').style.color=C.st;$('vEnd').style.color=C.en;
+  if(isScene(bgs)){bg.style.background=tone=='l'?'#cfe9f5':'#04050a';bg.innerHTML=sceneSvg(bgs,tone=='l',grad)}else{bg.innerHTML='';bgu()}
+  render()}
+var MAPS={start:'tStart',now:'pNow',rem:'tRem',dur:'pDur',end:'tEnd'};
+function applySet(){var k,e;for(k in MAPS){e=$(MAPS[k]);e.style.fontSize=ZS[Z[k]]==1?'':ZS[Z[k]]+'em';if(k!='rem')e.style.display=V[k]?'':'none'}
+  $('barW').style.display=V.bar?'':'none';render()}
+function gradCss(C,k,L){var P=Math.PI*2;
   var h1=C.h+C.a*Math.sin(k*P/45),h2=h1+C.o2+(C.a/2)*Math.sin(k*P/70),h3=h1+C.o3;
   var x1=25+15*Math.sin(k*P/37),y1=30+15*Math.cos(k*P/41),x2=75+15*Math.cos(k*P/53),y2=70+12*Math.sin(k*P/47),x3=60+25*Math.sin(k*P/61),y3=15+10*Math.cos(k*P/59);
   function f(n){return Math.round(n*10)/10}
-  bg.style.background='radial-gradient(ellipse at '+f(x1)+'% '+f(y1)+'%,hsla('+f(h1)+','+C.s+'%,'+C.l+'%,.55),rgba(4,5,10,0) 60%),radial-gradient(ellipse at '+f(x2)+'% '+f(y2)+'%,hsla('+f(h2)+','+Math.round(C.s*.92)+'%,'+(C.l-4)+'%,.5),rgba(4,5,10,0) 55%),radial-gradient(ellipse at '+f(x3)+'% '+f(y3)+'%,hsla('+f(h3)+','+Math.round(C.s*.92)+'%,'+(C.l-6)+'%,.4),rgba(4,5,10,0) 50%),#04050a'}
+  if(L)return 'radial-gradient(ellipse at '+f(x1)+'% '+f(y1)+'%,hsla('+f(h1)+','+C.s+'%,'+C.l+'%,.95),hsla('+f(h1)+','+C.s+'%,'+C.l+'%,0) 62%),radial-gradient(ellipse at '+f(x2)+'% '+f(y2)+'%,hsla('+f(h2)+','+C.s+'%,'+(C.l+2)+'%,.9),hsla('+f(h2)+','+C.s+'%,'+(C.l+2)+'%,0) 58%),radial-gradient(ellipse at '+f(x3)+'% '+f(y3)+'%,hsla('+f(h3)+','+C.s+'%,'+(C.l+4)+'%,.85),hsla('+f(h3)+','+C.s+'%,'+(C.l+4)+'%,0) 52%),hsl('+f(h1)+',50%,90%)';
+  return 'radial-gradient(ellipse at '+f(x1)+'% '+f(y1)+'%,hsla('+f(h1)+','+C.s+'%,'+C.l+'%,.55),rgba(4,5,10,0) 60%),radial-gradient(ellipse at '+f(x2)+'% '+f(y2)+'%,hsla('+f(h2)+','+Math.round(C.s*.92)+'%,'+(C.l-4)+'%,.5),rgba(4,5,10,0) 55%),radial-gradient(ellipse at '+f(x3)+'% '+f(y3)+'%,hsla('+f(h3)+','+Math.round(C.s*.92)+'%,'+(C.l-6)+'%,.4),rgba(4,5,10,0) 50%),#04050a'}
+function bgu(){if(isScene(bgs))return;bg.style.background=gradCss(curP(),grad?now()/M:0,tone=='l')}
 
 function cls(id,c){var e=$(id);if(e.className!==c)e.className=c}
-function render(){var t=now(),r=calc(t);
+function render(){var t=now(),r=calc(t),TX=tone=='l'?'#1c2340':'#fff',er=$('tRem'),sh=(V.rem||r.fin)?'':'none';
+  if(er.style.display!==sh)er.style.display=sh;
   txt('vNow',hm(t));txt('vStart',hm(r.start));txt('vEnd',hm(r.end));txt('vDur',fd(r.dur));
   $('hStart').style.visibility=(!S.st&&!S.sFix)?'visible':'hidden';
   var v=$('vRem'),b=$('bar');
   if(r.fin){var mg=msg||defMsg(),L=mg.length+20*(mg.split('\n').length-1),fs=L<=12?9:L<=24?6.5:L<=48?5:4;
     txt('vRem',mg);v.style.fontSize=fs+'em';v.style.whiteSpace='pre-wrap';v.style.unicodeBidi='plaintext';v.style.lineHeight='1.15';v.style.maxWidth=Math.round($('stack').clientWidth*0.96)+'px';
-    v.style.color='#fff';b.style.backgroundColor='#fff';txt('lRem',tr('timeUp'));b.style.width='0%'}
+    v.style.color=TX;b.style.backgroundColor=TX;txt('lRem',tr('timeUp'));b.style.width='0%'}
   else{var s=fr(r.rem);txt('vRem',s);v.style.fontSize=(s.length>5?'11em':'14em');v.style.whiteSpace='nowrap';v.style.unicodeBidi='';v.style.lineHeight='';v.style.maxWidth='';
-    var w=S.st&&!r.wait&&r.rem<=warnAt(r.dur),c=w?curP().w:'#fff';v.style.color=c;b.style.backgroundColor=c;
+    var w=warnOn&&S.st&&!r.wait&&r.rem<=warnAt(r.dur),c=w?curP().w:TX;v.style.color=c;b.style.backgroundColor=c;
     txt('lRem',S.pa?tr('paused'):(r.wait?J(function(lg){return trL(lg,'startsAt')+hm(r.start)}):tr('rem')));
     var p=S.st&&!r.wait&&r.dur>0?Math.max(0,Math.min(1,r.rem/r.dur)):1;b.style.width=(Math.round(p*1000)/10)+'%'}
   v.style.opacity=S.pa?'.55':'1';
   cls('bPlay','sb'+(S.st&&!S.pa&&!r.fin?' act':''));
   cls('bPause','sb'+(S.pa?' act':''));
   cls('bNotes','sb'+(nO?' act':''));}
-function saveS(){store(KEY,JSON.stringify({S:S,n:nO,col:col,msg:msg,langs:langs,dialOn:dialOn,pal:pal,grad:grad}));}
+function saveS(){store(KEY,JSON.stringify({S:S,n:nO,col:col,msg:msg,langs:langs,dialOn:dialOn,bgs:bgs,tone:tone,grad:grad,V:V,Z:Z,warn:warnOn}));}
 
 function hideDials(){if(!dialOn)return false;dialOn=false;var n=[];for(var i=0;i<langs.length;i++)if(!isDial(langs[i]))n.push(langs[i]);if(!n.length)n=['it'];langs=n;lang=langs[0];return true}
 function reset(silent){if(hideDials()&&!silent&&window.applyLangRef)window.applyLangRef();S.st=false;S.pa=false;S.sFix=false;S.anc='dur';S.dur=S.dur0;if(!silent){saveS();render()}}
@@ -453,14 +573,34 @@ function lopen(){kclose();mclose();if(pp.style.display=='block')pclose();
   lp.style.left=Math.max(0,Math.round(br.right-lp.offsetWidth))+'px';lp.style.top=Math.max(0,Math.round(br.top-lp.offsetHeight-em))+'px';$('bLang').className='ib act'}
 function lclose(){lp.style.display='none';kov.style.display='none';$('bLang').className='ib'}
 $('bLang').onclick=function(){if(lp.style.display=='block')lclose();else lopen()};
-pp=$('pp');var PK={aurora:'pAurora',ocean:'pOcean',sunset:'pSunset',forest:'pForest',bw:'pBw'};
-function pbuild(){var h='',i,j,P;for(i=0;i<PALS.length;i++){P=PALS[i];h+='<button data-p="'+i+'"'+(i==pal?' class="on"':'')+'><span class="sw">';
-    for(j=0;j<3;j++)h+='<i style="background:'+P.sw[j]+'"></i>';h+='</span><span>'+tr(PK[P.id])+'</span></button>'}
-  h+='<div class="sep"></div><button class="tg" id="pGrad"><span>'+tr('grad')+'</span><span class="sl'+(grad?' on':'')+'"><i></i></span></button>';
-  pp.innerHTML=h;var bs=pp.getElementsByTagName('button');
-  for(i=0;i<bs.length;i++)(function(b){b.onclick=function(){if(b.id=='pGrad')grad=!grad;else pal=parseInt(b.getAttribute('data-p'),10);saveS();applyPal();pbuild()}})(bs[i])}
-function popen(){kclose();mclose();lclose();pbuild();pp.style.display='block';kov.style.display='block';var br=$('bPal').getBoundingClientRect();
-  pp.style.left=Math.max(0,Math.round(br.right-pp.offsetWidth))+'px';pp.style.top=Math.max(0,Math.round(br.top-pp.offsetHeight-em))+'px';$('bPal').className='ib act'}
+pp=$('pp');
+var CHK='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',MIN='<svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>',PLS='<svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>',thc={};
+function thumb(id){var k=id+tone,C;if(!thc[k]){if(isScene(id))thc[k]='url("data:image/svg+xml;charset=utf-8,'+encodeURIComponent(sceneSvg(id,tone=='l',false))+'") center/cover';else{C=palOf(id);thc[k]=gradCss(C,0,LPALS.indexOf(C)>=0)}}return thc[k]}
+function sbuild(){var st=pp.scrollTop,h='',i,k,rows=[['start',1],['now',1],['rem',1],['bar',0],['dur',1],['end',1]],on,list,C,nm={aurora:'pAurora',ocean:'pOcean',sunset:'pSunset',forest:'pForest',bw:'pBw',peach:'pPeach',mint:'pMint',azure:'pAzure',lav:'pLav',sand:'pSand'};
+  h+='<button class="ib x" data-a="close" title="'+tr('close')+'"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button><h1>'+tr('setT')+'</h1><h2>'+tr('setShow')+'</h2>';
+  for(i=0;i<rows.length;i++){k=rows[i][0];on=!!V[k];
+    h+='<div class="sr'+(on?'':' off')+'" data-t="'+k+'"><button class="scb'+(on?' on':'')+'">'+CHK+'</button><span class="slb">'+tr(k)+'</span>';
+    if(rows[i][1])h+='<span class="zs"><button class="zb'+(Z[k]<=0?' dis':'')+'" data-z="'+k+'" data-d="-1" title="'+tr('szMin')+'">'+MIN+'</button><span class="zv">'+Math.round(ZS[Z[k]]*100)+'%</span><button class="zb'+(Z[k]>=ZS.length-1?' dis':'')+'" data-z="'+k+'" data-d="1" title="'+tr('szPlus')+'">'+PLS+'</button></span>';
+    h+='</div>'}
+  h+='<div class="sr'+(warnOn?'':' off')+'" data-t="warn"><button class="scb'+(warnOn?' on':'')+'">'+CHK+'</button><span class="slb">'+tr('warnOn')+'</span></div><p class="nt">'+tr('showHelp')+'</p>';
+  h+='<h2>'+tr('setBg')+'</h2><div class="seg"><button data-tone="d"'+(tone=='d'?' class="on"':'')+'><span>'+tr('toneD')+'</span></button><button data-tone="l"'+(tone=='l'?' class="on"':'')+'><span>'+tr('toneL')+'</span></button></div>';
+  h+='<h2>'+tr('gradsT')+'</h2><div class="bgg">';list=tone=='l'?LPALS:PALS;
+  for(i=0;i<list.length;i++){C=list[i];h+='<button class="bgt'+(bgs==C.id?' on':'')+'" data-b="'+C.id+'"><span>'+tr(nm[C.id])+'</span></button>'}
+  h+='</div><h2>'+tr('scenesT')+'</h2><div class="bgg">';
+  for(i=0;i<SCN.length;i++)h+='<button class="bgt'+(bgs==SCN[i][0]?' on':'')+'" data-b="'+SCN[i][0]+'"><span>'+tr(SCN[i][1])+'</span></button>';
+  h+='</div><div class="sr'+(grad?'':' off')+'" data-t="anim" style="margin-top:1em"><button class="scb'+(grad?' on':'')+'">'+CHK+'</button><span class="slb">'+tr('anim')+'</span></div>';
+  pp.innerHTML=h;var ts=pp.getElementsByClassName('bgt');for(i=0;i<ts.length;i++)ts[i].style.background=thumb(ts[i].getAttribute('data-b'));
+  pp.scrollTop=st}
+function ppUp(e,att){var n=e.target;while(n&&n!==pp){if(n.getAttribute&&n.getAttribute(att)!==null)return n;n=n.parentNode}return null}
+pp.onclick=function(e){var n,k,d;
+  if((n=ppUp(e,'data-a'))){pclose();return}
+  if((n=ppUp(e,'data-z'))){k=n.getAttribute('data-z');d=parseInt(n.getAttribute('data-d'),10);Z[k]=Math.max(0,Math.min(ZS.length-1,Z[k]+d));saveS();applySet();sbuild();return}
+  if((n=ppUp(e,'data-tone'))){var t=n.getAttribute('data-tone');if(t!=tone){tone=t;if(!isScene(bgs)){var C=palOf(bgs),lt=LPALS.indexOf(C)>=0;if((t=='l')!==lt)bgs=(t=='l'?LPALS:PALS)[0].id}saveS();applyBg();sbuild()}return}
+  if((n=ppUp(e,'data-b'))){bgs=n.getAttribute('data-b');saveS();applyBg();sbuild();return}
+  if((n=ppUp(e,'data-t'))){k=n.getAttribute('data-t');
+    if(k=='warn')warnOn=!warnOn;else if(k=='anim'){grad=!grad;saveS();applyBg();sbuild();return}else V[k]=V[k]?0:1;
+    saveS();applySet();sbuild()}};
+function popen(){kclose();mclose();lclose();sbuild();pp.style.display='block';kov.style.display='block';$('bPal').className='ib act'}
 function pclose(){pp.style.display='none';kov.style.display='none';$('bPal').className='ib'}
 $('bPal').onclick=function(){if(pp.style.display=='block')pclose();else popen()};
 var hov=$('hov'),hp=$('hp');
@@ -483,6 +623,7 @@ function hopen(){kclose();mclose();lclose();pclose();
   hit(ico('bMsg'),'<strong>Fine</strong> imposta il messaggio da mostrare alla fine, anche su due righe. Quello predefinito è “'+defMsg().replace(/\n/g,' / ')+'”.')+
   hit(ico('bNotes'),'<strong>Note</strong> apre un pannello a destra su cui scrivere <strong>a mano</strong>, con il dito o la penna della lavagna, oppure con la <strong>tastiera</strong>. Ci sono tre colori, la gomma e “cancella tutto”.')+
   hit(ico('bFull'),'<strong>Schermo intero</strong> nasconde le barre del browser.')+
+  hit(ico('bPal'),'<strong>Impostazioni</strong> sceglie cosa mostrare (inizio, ora attuale, tempo rimanente, barra, durata, fine) e quanto grande: se il conto alla rovescia mette ansia, rimpiccioliscilo o nascondilo. Poi lo sfondo: sfumature o paesaggi, in versione scura o chiara.')+
   '</div></div>'+
   '<div class="ft"><span class="ver">Tutto resta salvato su questo dispositivo, anche se chiudi la pagina.</span><span class="ver">profquantomanca · versione '+VER+'</span></div>';
   $('hX').onclick=hclose;hov.style.display='block';$('bHelp').className='ib act'}
@@ -490,7 +631,7 @@ function hclose(){hov.style.display='none';$('bHelp').className='ib'}
 $('bHelp').onclick=hopen;hov.onclick=function(e){if(e.target==hov)hclose()};
 window.addEventListener('resize',function(){scale();sideW();if(nO)fit();kclose();lclose();pclose();render()});
 if(saved){if(saved.col)setCol(saved.col);if(saved.n)tog(true)}
-applyLang();applyPal();sideW();
+applyLang();applyBg();applySet();sideW();
 setInterval(render,250);setInterval(bgu,2000);
 if(S.st)wake();
 })();

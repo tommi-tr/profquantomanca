@@ -13,12 +13,13 @@ The interface is in Italian.
 - Settings, notes and the end message are kept in the browser's `localStorage`, so reloading the page does not lose a running timer.
 - Designed to work on older Android browsers built into whiteboards.
 - Built-in instructions in Italian (question mark button, bottom left).
-- Five colour palettes (Aurora, Ocean, Sunset, Forest, Black and white) and an on/off switch for the animated gradient background (palette button, bottom right).
+- Settings panel (button bottom right): show or hide each element (start, current time, remaining time, progress bar, duration, end) and resize each one from 50% to 140%.
+- Backgrounds: gradients plus four illustrated landscapes (forest, aquarium, mountains, sky/space), each in a dark and a light version. Light mode uses soft coloured gradients, never pure white. Optional animation.
 - Languages: Italian, English, French, Spanish, German and Arabic (right-to-left). Up to two languages can be shown side by side (globe button, bottom right). A few Italian dialects are hidden in the menu as an easter egg.
 
 ## Download
 
-The download button (bottom right) links to the versioned copy in `dist/`, e.g. `dist/profquantomanca_v1.10.html`, which is identical to `index.html`.
+The download button (bottom right) links to the versioned copy in `dist/`, e.g. `dist/profquantomanca_v1.11.html`, which is identical to `index.html`.
 
 ## Deployment
 
@@ -26,4 +27,4 @@ Hosted on Vercel as a static site (Framework preset: Other, no build command). E
 
 ## Version
 
-1.10
+1.11
